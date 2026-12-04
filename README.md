@@ -49,6 +49,11 @@ It finds the best moments and automatically posts clips to YouTube Shorts, Insta
 Also integrated Stripe payments to make it a full SaaS app!
 
    
+-  [**LLM Inference & GPU Optimization**](https://github.com/khalidkarimkqr/LLM-Inference-Benchmarking)  
+A benchmarking toolkit for LLM serving with vLLM and SGLang support, built using Python, CUDA, and Triton.  
+On an NVIDIA T4, the fused RMSNorm kernel ran 11.37x faster than eager PyTorch, and vLLM throughput scaled 6.56x with 8 concurrent requests.
+
+
 -  [**NASA Mission Control**](https://github.com/khalidkarimkqr/nasa-project)  
 A fullstack space mission scheduler that connects to the SpaceX API.  
 Deployed using Docker on an AWS EC2 server with a complete CI/CD pipeline built using GitHub Actions.
